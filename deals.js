@@ -37,9 +37,9 @@ New York, US`,
 1× IPv4
 1Gbps Port
 Los Angeles, US`,
-    price: "$10.8",
+    price: "$12.8",
     period: "/ year",
-    link: "https://billing.dedirock.com/aff.php?aff=7&pid=265",
+    link: "https://billing.dedirock.com/aff.php?aff=7&pid=279",
     buttonText: "Buy Now"
   },
   {
