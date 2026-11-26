@@ -50,7 +50,7 @@ Los Angeles, US`,
     country: "USA",
     specs: `1 vCPU
 1GB RAM
-55 GB HHD
+50 GB HHD
 3000G Bandwidth
 1× IPv4
 1Gbps Port
