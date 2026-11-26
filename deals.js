@@ -56,8 +56,8 @@ Los Angeles, US`,
 1Gbps Port
 Multiple Locations，US`,
     price: "$12.2",
-    period: "/ year，USA code: PREBF26",
-    link: "https://app.cloudcone.com/vps/528/create?token=ccturns9-stor-vps-1&ref=11970",
+    period: "/ year",
+    link: "https://qqvps.cc/1941.html",
     buttonText: "Buy Now"
   },
   {
@@ -93,7 +93,7 @@ Multiple Global Locations`,
 Multiple Locations，US`,
     price: "$15.9",
     period: "/ year",
-    link: "https://my.racknerd.com/aff.php?aff=12581&pid=968",
+    link: "https://qqvps.cc/1922.html",
     buttonText: "Buy Now"
   },
   {
@@ -114,6 +114,24 @@ Los Angeles, US`,
     link: "https://billing.dedirock.com/aff.php?aff=7&pid=126",
     buttonText: "Buy Now"
   },
+  {
+    section: "under25",
+    provider: "ColoCrossing",
+    plan: "1 vCPU - 1GB RAM",
+    tags: ["kvm", "ssd"],
+    country: "USA",
+    specs: `1 vCPU
+1GB RAM
+20GB SSD
+20 TB Bandwidth
+1× IPv4
+1Gbps Port
+Multiple Locations，US`,
+    price: "$17.9",
+    period: "/ year",
+    link: "https://qqvps.cc/1948.html",
+    buttonText: "Buy Now"
+  },  
   {
     section: "under25",
     provider: "RackNerd",
