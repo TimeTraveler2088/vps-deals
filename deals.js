@@ -80,24 +80,6 @@ Multiple Locations，US`,
   },   
   {
     section: "under25",
-    provider: "BitsFlow",
-    plan: "1 vCPU - 1GB RAM",
-    tags: ["kvm","nvme"],
-    country: "USA, Germany, United Kingdom, Hong Kong, Japan",
-    specs: `1 vCPU
-1GB RAM
-20GB NVMe SSD
-4000G Bandwidth
-1× IPv4 + /64 IPv6
-2.5Gbps Port
-Multiple Global Locations`,
-    price: "$14.7",
-    period: "/ year",
-    link: "https://bitsflow.cloud/26-aut-yp.html",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "under25",
     provider: "RackNerd",
     plan: "1 vCPU - 1GB RAM",
     tags: ["kvm", "ssd"],
@@ -112,6 +94,24 @@ Multiple Locations，US`,
     price: "$15.9",
     period: "/ year",
     link: "https://qqvps.cc/1922.html",
+    buttonText: "Buy Now"
+  },
+  {
+    section: "under25",
+    provider: "BitsFlow",
+    plan: "1 vCPU - 1GB RAM",
+    tags: ["kvm","nvme"],
+    country: "USA, Germany, United Kingdom, Hong Kong, Japan",
+    specs: `1 vCPU
+1GB RAM
+20GB NVMe SSD
+4000G Bandwidth
+1× IPv4 + /64 IPv6
+2.5Gbps Port
+Multiple Global Locations`,
+    price: "$16.1",
+    period: "/ year",
+    link: "https://bitsflow.cloud/26-aut-yp.html",
     buttonText: "Buy Now"
   },
   {
