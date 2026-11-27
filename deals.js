@@ -8,20 +8,20 @@ const dealsData = [
   // ---------- ≤ $25 / year ----------
   {
     section: "under25",           // 所属分区：under25 / under30 / China / storage / tempsms
-    provider: "DediRock",         // 商家名称
-    plan: "1 vCPU - 2GB RAM",     // 套餐规格
+    provider: "DartNode",         // 商家名称
+    plan: "1 vCPU - 1GB RAM",     // 套餐规格
     tags: [ "kvm", "ssd"],         // 标签：china-optimized / kvm / nvme / dedicated / storage
     country: "USA",                // 国家
     specs: `1 vCPU                
-2GB RAM
-30GB SSD
-2000G Bandwidth
+1GB RAM
+10GB SSD
+Unmetered Bandwidth
 1× IPv4
 1Gbps Port
-New York, US`,
-    price: "$9.8",
+Multiple Locations，US`,
+    price: "$12",
     period: "/ year",
-    link: "https://billing.dedirock.com/aff.php?aff=7&pid=264",                    // 购买链接，改成真实链接
+    link: "https://dartnode.com/warehouse-deals/293?aff=ChubbyRaccoon758",                    // 购买链接，改成真实链接
     buttonText: "Buy Now"
   },
   {
