@@ -60,6 +60,24 @@ Multiple Locations，US`,
     link: "https://qqvps.cc/1941.html",
     buttonText: "Buy Now"
   },
+   {
+    section: "under25",
+    provider: "ColoCrossing",
+    plan: "1 vCPU - 1GB RAM",
+    tags: ["kvm", "ssd"],
+    country: "USA",
+    specs: `1 vCPU
+1GB RAM
+20GB SSD
+20 TB Bandwidth
+1× IPv4
+1Gbps Port
+Multiple Locations，US`,
+    price: "$14.2",
+    period: "/ year",
+    link: "https://cloud.colocrossing.com/aff.php?aff=799&pid=205",
+    buttonText: "Buy Now"
+  },   
   {
     section: "under25",
     provider: "BitsFlow",
@@ -150,6 +168,24 @@ Multiple Locations，US`,
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=952",
     buttonText: "Buy Now"
   },
+   {
+    section: "under25",
+    provider: "ColoCrossing",
+    plan: "3 vCPU - 4GB RAM",
+    tags: ["kvm", "ssd"],
+    country: "USA",
+    specs: `3 vCPU
+4GB RAM
+30GB SSD
+10 TB Bandwidth
+1× IPv4
+1Gbps Port
+Multiple Locations，US`,
+    price: "$24.9",
+    period: "/ year",
+    link: "https://cloud.colocrossing.com/aff.php?aff=799&pid=204",
+    buttonText: "Buy Now"
+  },   
   {
     section: "under25",
     provider: "GreenCloud",
