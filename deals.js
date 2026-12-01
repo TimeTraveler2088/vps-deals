@@ -413,14 +413,14 @@ Multiple Locations，US`,
     tags: ["kvm", "nvme", "china-optimized"],
     country: "USA, Germany, Japan",
     specs: `1 vCPU
-1GB RAM
-20GB NVMe SSD
-500G Bandwidth
+768MB RAM
+7GB NVMe SSD
+300G Bandwidth
 1× IPv4 + /64 IPv6
 150 Mbps Port
 Multiple Global Locations
 AS9929 & CMIN2`,
-    price: "$52.4",
+    price: "$26.8",
     period: "/ year",
     link: "https://ccp.nosla.cloud/order/forms/a/OTYx",
     buttonText: "Buy Now"
@@ -432,14 +432,14 @@ AS9929 & CMIN2`,
     tags: ["kvm", "nvme", "china-optimized"],
     country: "USA, Germany, Japan",
     specs: `1 vCPU（AMD 7V13）
-1GB RAM
-30GB NVMe SSD
+768MB RAM
+10GB NVMe SSD
 500G Bandwidth
 1× IPv4 + /64 IPv6
 500 Mbps Port
 Multiple Global Locations
 CN2 GIA & AS9929 & CMIN2`,
-    price: "$65.9",
+    price: "$55.2",
     period: "/ year",
     link: "https://ccp.nosla.cloud/order/forms/a/OTYx",
     buttonText: "Buy Now"
