@@ -134,24 +134,6 @@ Multiple Locations，US`,
   },   
   {
     section: "under25",
-    provider: "GreenCloud",
-    plan: "2 vCPU - 4GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA, Germany, Japan, Singapore, Hong Kong, Netherlands",
-    specs: `2 vCPU
-4G RAM
-35GB SSD RAID-10 Hard drive
-4000G Bandwidth
-1× IPv4 + /64 IPv6
-10Gbps Port
-Multiple Global Locations`,
-    price: "$25",
-    period: "/ year",
-    link: "https://greencloudvps.com/billing/aff.php?aff=8417&pid=6666",
-    buttonText: "Buy Now"
-  },  
-  {
-    section: "under25",
     provider: "BitsFlow",
     plan: "1 vCPU - 1GB RAM",
     tags: ["kvm","nvme"],
@@ -259,25 +241,7 @@ Multiple Locations，US`,
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=953",
     buttonText: "Buy Now"
-  },
-  {
-    section: "under30",
-    provider: "GreenCloud",
-    plan: "4 vCPU - 6GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA, Germany, Japan, Singapore, Hong Kong, Netherlands",
-    specs: `4 vCPU
-6G RAM
-60GB SSD RAID-10 Hard drive
-8000G Bandwidth
-1× IPv4 + /64 IPv6
-10Gbps Port
-Multiple Global Locations`,
-    price: "$45",
-    period: "/ year",
-    link: "https://greencloudvps.com/billing/aff.php?aff=8417&pid=6666",
-    buttonText: "Buy Now"
-  },    
+  }, 
   {
     section: "under30",
     provider: "RackNerd",
@@ -294,42 +258,6 @@ Multiple Locations，US`,
     price: "$59.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=954",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "under30",
-    provider: "RackNerd",
-    plan: "6 vCPU - 6GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA",
-    specs: `6 vCPU
-6GB RAM
-100 GB PURE SSD RAID-10 Storage
-12000G Bandwidth
-1× IPv4
-1Gbps Port
-Multiple Locations，US`,
-    price: "$89.9",
-    period: "/ year",
-    link: "https://my.racknerd.com/aff.php?aff=12581&pid=955",
-    buttonText: "Buy Now"
-  },
-    {
-    section: "under30",
-    provider: "RackNerd",
-    plan: "7 vCPU - 8GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA",
-    specs: `7 vCPU
-8GB RAM
-150 GB PURE SSD RAID-10 Storage
-20000G Bandwidth
-1× IPv4
-1Gbps Port
-Multiple Locations，US`,
-    price: "$119.9",
-    period: "/ year",
-    link: "https://my.racknerd.com/aff.php?aff=12581&pid=956",
     buttonText: "Buy Now"
   },
 
@@ -448,158 +376,26 @@ CN2 GIA & AS9929 & CMIN2`,
     link: "https://portal.sa.net/aff.php?aff=399",
     buttonText: "Buy Now"
   },    
-  {
-    section: "china",
-    provider: "BandwagonHost",
-    plan: "CN2 GIA",
-    tags: ["kvm", "ssd" , "china-optimized"],
-    country: "Japan",
-    specs: `2 vCPU
-2GB RAM
-40GB SSD
-500G Bandwidth
-1× IPv4
-1.5Gbps Port
-Japan
-CN2 GIA`,
-    price: "$49.9",
-    period: "/ month",
-    link: "https://bwh89.net/aff.php?aff=76203&pid=134",
-    buttonText: "Buy Now"
-  },  
- {
-    section: "china",
-    provider: "BandwagonHost",
-    plan: "CN2 GIA",
-    tags: ["kvm", "ssd" , "china-optimized"],
-    country: "Hong Kong",
-    specs: `2 vCPU
-2GB RAM
-40GB SSD
-500G Bandwidth
-1× IPv4
-1Gbps Port
-Hong Kong
-CN2 GIA`,
-    price: "$89.9",
-    period: "/ month",
-    link: "https://bwh89.net/aff.php?aff=76203&pid=95",
-    buttonText: "Buy Now"
-  },  
-  {
-    section: "china",
-    provider: "BandwagonHost",
-    plan: "CN2 GIA",
-    tags: ["kvm", "ssd" , "china-optimized"],
-    country: "Japan",
-    specs: `2 vCPU
-2GB RAM
-40GB SSD
-500G Bandwidth
-1× IPv4
-1.2Gbps Port
-Japan
-CN2 GIA`,
-    price: "$89.9",
-    period: "/ month",
-    link: "https://bwh89.net/aff.php?aff=76203&pid=108",
-    buttonText: "Buy Now"
-  },  
+
 
   // ---------- Storage VPS ----------
   {
     section: "storage",
     provider: "DediRock",
-    plan: "Storage 1000G",
+    plan: "Storage 256G - 2TB",
     tags: ["kvm", "storage"],
     country: "USA",
     specs: `1 vCPU
 1GB RAM
-1000GB HDD
+256G - 2TB HDD
 
 2000G Bandwidth
 1× IPv4
 1Gbps Port
 New York, US`,
-    price: "$17.6",
+    price: "$$12.8",
     period: "/ year",
-    link: "https://billing.dedirock.com/aff.php?aff=7&pid=107",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "month",
-    provider: "AlphaVPS",
-    plan: "Storage 128G",
-    tags: ["kvm", "storage"],
-    country: "USA",
-    specs: `1 vCPU
-512M RAM
-128GB RAID60 HDD
-
-500G Bandwidth
-1× IPv4 + /64 IPv6
-10Gbps Port
-Bulgaria`,
-    price: "$17.8",
-    period: "/ year",
-    link: "https://alphavps.com/clients/aff.php?aff=902&pid=246",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "storage",
-    provider: "GreenCloud",
-    plan: "Storage 500G",
-    tags: ["kvm", "storage"],
-    country: "USA, Japan, Singapore",
-    specs: `1 vCPU
-2G RAM
-20GB NVMe OS Boot
-500GB SATA RAID-10 Hard drives
-3000G Bandwidth
-1× IPv4 + /64 IPv6
-10Gbps Port
-Multiple Global Locations`,
-    price: "$25",
-    period: "/ year",
-    link: "https://greencloudvps.com/billing/aff.php?aff=8417&gid=73",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "storage",
-    provider: "DediRock",
-    plan: "Storage 256G SSD",
-    tags: ["kvm", "ssd"],
-    country: "USA",
-    specs: `1 vCPU
-2GB RAM
-256GB SSD
-
-2000G Bandwidth
-1× IPv4
-1Gbps Port
-Los Angeles, US`,
-    price: "$28.9",
-    period: "/ year",
-    link: "https://billing.dedirock.com/aff.php?aff=7&pid=265",
-    buttonText: "Buy Now"
-  },   
-  {
-    section: "storage",
-    provider: "GreenCloud",
-    plan: "Storage 1000G",
-    tags: ["kvm", "storage"],
-    country: "USA, Japan, Singapore",
-    specs: `2 vCPU
-3G RAM
-40GB NVMe OS Boot
-1000GB SATA RAID-10 Hard drives
-6000G Bandwidth
-1× IPv4 + /64 IPv6
-10Gbps Port
-Multiple Global Locations`,
-    price: "$45",
-    period: "/ year",
-    link: "https://greencloudvps.com/billing/aff.php?aff=8417&gid=73",
+    link: "https://qqvps.cc/1913.html",
     buttonText: "Buy Now"
   },
 
