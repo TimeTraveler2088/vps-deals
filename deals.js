@@ -12,24 +12,6 @@ const dealsData = [
     plan: "1 vCPU - 1GB RAM",     // 套餐规格
     tags: [ "kvm", "ssd"],         // 标签：china-optimized / kvm / nvme / dedicated / storage
     country: "USA",                // 国家
-    specs: `1 vCPU                
-1GB RAM
-10GB SSD
-Unmetered Bandwidth
-1× IPv4
-1Gbps Port
-Multiple Locations，US`,
-    price: "$10",
-    period: "/ year",
-    link: "https://dartnode.com/?aff=ChubbyRaccoon758",                    // 购买链接，改成真实链接
-    buttonText: "Buy Now"
-  },
-  {
-    section: "under25",           // 所属分区：under25 / under30 / China / storage / tempsms
-    provider: "DartNode",         // 商家名称
-    plan: "1 vCPU - 1GB RAM",     // 套餐规格
-    tags: [ "kvm", "ssd"],         // 标签：china-optimized / kvm / nvme / dedicated / storage
-    country: "USA",                // 国家
     specs: `1 vCPU Ryzen                
 1GB RAM
 10GB SSD
@@ -78,24 +60,6 @@ Multiple Locations，US`,
     link: "https://qqvps.cc/1941.html",
     buttonText: "Buy Now"
   },
-   {
-    section: "under25",
-    provider: "ColoCrossing",
-    plan: "1 vCPU - 1GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA",
-    specs: `1 vCPU
-1GB RAM
-20GB SSD
-20 TB Bandwidth
-1× IPv4
-1Gbps Port
-Multiple Locations，US`,
-    price: "$14.2",
-    period: "/ year",
-    link: "https://cloud.colocrossing.com/aff.php?aff=799&pid=205",
-    buttonText: "Buy Now"
-  }, 
   {
     section: "under25",
     provider: "ColoCrossing",
