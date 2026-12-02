@@ -95,25 +95,25 @@ Multiple Locations，US`,
     period: "/ year",
     link: "https://cloud.colocrossing.com/aff.php?aff=799&pid=205",
     buttonText: "Buy Now"
-  },   
+  }, 
   {
     section: "under25",
-    provider: "RackNerd",
+    provider: "ColoCrossing",
     plan: "1 vCPU - 1GB RAM",
     tags: ["kvm", "ssd"],
     country: "USA",
     specs: `1 vCPU
 1GB RAM
-20 GB PURE SSD RAID-10 Storage
-3000G Bandwidth
+20GB SSD
+20 TB Bandwidth
 1× IPv4
 1Gbps Port
 Multiple Locations，US`,
-    price: "$15.9",
+    price: "$14.2",
     period: "/ year",
-    link: "https://qqvps.cc/1922.html",
+    link: "https://qqvps.cc/1948.html",
     buttonText: "Buy Now"
-  },
+  },      
   {
     section: "under25",
     provider: "BitsFlow",
@@ -132,42 +132,6 @@ Multiple Global Locations`,
     link: "https://bitsflow.cloud/26-aut-yp.html",
     buttonText: "Buy Now"
   },
-  {
-    section: "under25",
-    provider: "DediRock",
-    plan: "1 vCPU - 2GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA",
-    specs: `1 vCPU
-2GB RAM
-20GB SSD
-2000G Bandwidth
-1× IPv4
-1Gbps Port
-Los Angeles, US`,
-    price: "$17.8",
-    period: "/ year",
-    link: "https://billing.dedirock.com/aff.php?aff=7&pid=126",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "under25",
-    provider: "ColoCrossing",
-    plan: "1 vCPU - 1GB RAM",
-    tags: ["kvm", "ssd"],
-    country: "USA",
-    specs: `1 vCPU
-1GB RAM
-20GB SSD
-20 TB Bandwidth
-1× IPv4
-1Gbps Port
-Multiple Locations，US`,
-    price: "$17.9",
-    period: "/ year",
-    link: "https://qqvps.cc/1948.html",
-    buttonText: "Buy Now"
-  },  
   {
     section: "under25",
     provider: "RackNerd",
@@ -657,25 +621,6 @@ Los Angeles, US`,
   },   
   {
     section: "storage",
-    provider: "HostBrr",
-    plan: "Storage 1000G",
-    tags: ["kvm", "storage"],
-    country: "USA, Germany",
-    specs: `1 vCPU （AMD EPYC 7003/9004）
-1G ECC RAM
-15GB NVMe Gen4 Storage
-1000 GB HDD Raid-6 storage
-5000 Bandwidth
-1× IPv4 + /64 IPv6
-10Gbps Port
-Germany`,
-    price: "$40",
-    period: "/ year",
-    link: "https://my.hostbrr.com/order/main/packages/BF2025/?group_id=62&a=MjIwMw==",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "storage",
     provider: "GreenCloud",
     plan: "Storage 1000G",
     tags: ["kvm", "storage"],
@@ -697,42 +642,12 @@ Multiple Global Locations`,
   // ---------- Temp SMS ----------
   {
     section: "tempsms",
-    provider: "SMS-MAN",
-    plan: "SMS",
-    tags: ["temp sms"],
-    specs: `180+ countries · 1000+ services
-One-time & rental numbers`,
-    link: "https://sms-man.com/cn?ref=kYAjrypNLrYB",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "tempsms",
-    provider: "Hero SMS",
-    plan: "SMS",
-    tags: ["temp sms"],
-    specs: `180+ countries · 700+ services
-One-time & rental numbers`,
-    link: "https://hero-sms.com/?ref=1827954",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "tempsms",
     provider: "Tiger SMS",
     plan: "SMS",
     tags: ["temp sms"],
     specs: `100+ countries · 300+ services
 One-time & rental numbers`,
     link: "https://tiger-sms.com/r/8cdtzmmj",
-    buttonText: "Buy Now"
-  },
-  {
-    section: "tempsms",
-    provider: "Online SIM",
-    plan: "SMS",
-    tags: ["temp sms"],
-    specs: `100+ countries · 1000+ services
-One-time & rental numbers`,
-    link: "https://onlinesim.io/?aref=9631609",
     buttonText: "Buy Now"
   },
 
