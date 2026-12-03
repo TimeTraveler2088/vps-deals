@@ -287,7 +287,7 @@ AS9929 & CMIN2`,
     plan: "CN2 GIA & AS9929 & CMIN2",
     tags: ["kvm", "nvme", "china-optimized"],
     country: "USA, Germany, Japan",
-    specs: `1 vCPU（AMD 7V13）
+    specs: `1 vCPU
 768MB RAM
 10GB NVMe SSD
 500G Bandwidth
@@ -300,6 +300,25 @@ CN2 GIA & AS9929 & CMIN2`,
     link: "https://ccp.nosla.cloud/order/forms/a/OTYx",
     buttonText: "Buy Now"
   },
+  {
+    section: "china",
+    provider: "ZgoCloud",
+    plan: "AS9929 & CMIN2",
+    tags: ["kvm", "nvme", "china-optimized"],
+    country: "USA, Germany, Hong Kong",
+    specs: `1 vCPU
+1GB RAM
+10GB NVMe SSD
+500G Bandwidth
+1× IPv4
+100 Mbps Port
+Multiple Global Locations
+AS9929 & CMIN2`,
+    price: "$58",
+    period: "/ year",
+    link: "https://clients.zgovps.com/?affid=906&oid=7",
+    buttonText: "Buy Now"
+  },  
   {
     section: "china",
     provider: "GoMami",
