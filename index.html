@@ -23,16 +23,202 @@
   <meta name="keywords" content="Cheap VPS, Low End Deals, Server Deals, Budget VPS, China-optimized VPS">
   <title>Cheap VPS Deals | Curated Low-End Server Offers</title>
 
-  <!-- Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <!-- Bootstrap Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Bootstrap 5 (Cloudflare CDN + 国内镜像自动回退) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet" onerror="this.onerror=null;this.href='https://cdn.staticfile.net/bootstrap/5.3.3/css/bootstrap.min.css';">
+  <!-- Bootstrap Icons (Cloudflare CDN + 国内镜像自动回退) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" onerror="this.onerror=null;this.href='https://cdn.staticfile.net/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css';">
 
   <style>
+    /* 兜底基础布局层：即使所有外部 CDN 均加载失败，页面导航、网格、卡片与按钮依然保持完整排版 */
+    @layer bootstrap-fallback {
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; line-height: 1.5; }
+      h1, h2, h3, p { margin-top: 0; }
+      .container {
+        width: 100%;
+        max-width: 1320px;
+        margin-right: auto;
+        margin-left: auto;
+        padding-right: 0.75rem;
+        padding-left: 0.75rem;
+      }
+      .sticky-top { position: sticky; top: 0; z-index: 1020; }
+      .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.5rem 0;
+      }
+      .navbar > .container {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .navbar-brand {
+        color: #fff;
+        text-decoration: none;
+        font-size: 1.25rem;
+        padding: 0.3125rem 0;
+        margin-right: 1rem;
+        white-space: nowrap;
+      }
+      .navbar-toggler {
+        display: none;
+        background: transparent;
+        border: 1px solid rgba(255,255,255,0.25);
+        border-radius: 0.375rem;
+        padding: 0.25rem 0.6rem;
+        color: #fff;
+        cursor: pointer;
+      }
+      .navbar-toggler-icon {
+        display: inline-block;
+        width: 1.25em;
+        height: 1.25em;
+        background: linear-gradient(to bottom, #fff 0%, #fff 20%, transparent 20%, transparent 40%, #fff 40%, #fff 60%, transparent 60%, transparent 80%, #fff 80%, #fff 100%);
+      }
+      .navbar-collapse {
+        display: flex;
+        flex-basis: auto;
+        flex-grow: 1;
+        align-items: center;
+      }
+      .navbar-nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        list-style: none;
+        margin: 0 0 0 auto;
+        padding: 0;
+        gap: 0.25rem;
+      }
+      .nav-link {
+        display: block;
+        padding: 0.5rem 0.65rem;
+        color: rgba(255,255,255,0.75);
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: color 0.15s;
+      }
+      .nav-link:hover { color: #fff; }
+      @media (max-width: 991.98px) {
+        .navbar-toggler { display: inline-block; }
+        .navbar-collapse { flex-basis: 100%; flex-direction: column; align-items: flex-start; }
+        .navbar-collapse:not(.show) { display: none; }
+        .navbar-nav { flex-direction: column; align-items: flex-start; margin-left: 0; width: 100%; padding-top: 0.5rem; }
+      }
+      .text-center { text-align: center; }
+      .text-muted { color: var(--text-muted); }
+      .position-relative { position: relative; }
+      .d-inline-block { display: inline-block; }
+      .me-1 { margin-right: 0.25rem; }
+      .me-2 { margin-right: 0.5rem; }
+      .mt-2 { margin-top: 0.5rem; }
+      .mt-5 { margin-top: 3rem; }
+      .mb-0 { margin-bottom: 0; }
+      .mb-1 { margin-bottom: 0.25rem; }
+      .mb-2 { margin-bottom: 0.5rem; }
+      .ms-auto { margin-left: auto; }
+      .form-control {
+        display: block;
+        width: 100%;
+        padding: 0.375rem 0.75rem;
+        font-size: 1rem;
+        line-height: 1.5;
+        outline: none;
+      }
+      .form-select {
+        padding: 0.25rem 0.65rem;
+        font-size: 0.875rem;
+        border-radius: 0.25rem;
+        border: 1px solid var(--border);
+      }
+      .btn {
+        display: inline-block;
+        font-weight: 400;
+        text-align: center;
+        text-decoration: none;
+        vertical-align: middle;
+        cursor: pointer;
+        user-select: none;
+        border: 1px solid transparent;
+        padding: 0.375rem 0.75rem;
+        font-size: 1rem;
+        line-height: 1.5;
+        border-radius: 0.375rem;
+        transition: all 0.15s ease-in-out;
+      }
+      .btn-primary {
+        color: #fff;
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+      }
+      .btn-primary:hover {
+        color: #fff;
+        background-color: #0b5ed7;
+        border-color: #0a58ca;
+      }
+      .btn-outline-primary {
+        color: #0d6efd;
+        background-color: transparent;
+        border-color: #0d6efd;
+      }
+      .btn-outline-primary:hover {
+        color: #fff;
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+      }
+      .btn-outline-danger {
+        color: #dc3545;
+        background-color: transparent;
+        border-color: #dc3545;
+      }
+      .btn-outline-danger:hover {
+        color: #fff;
+        background-color: #dc3545;
+        border-color: #dc3545;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        margin-right: -0.5rem;
+        margin-left: -0.5rem;
+      }
+      .g-3 {
+        row-gap: 1rem;
+      }
+      .row > * {
+        width: 100%;
+        max-width: 100%;
+        padding-right: 0.5rem;
+        padding-left: 0.5rem;
+      }
+      @media (min-width: 768px) {
+        .col-md-6 { flex: 0 0 auto; width: 50%; }
+      }
+      @media (min-width: 992px) {
+        .col-lg-4 { flex: 0 0 auto; width: 33.333333%; }
+      }
+      @media (min-width: 1200px) {
+        .col-xl-3 { flex: 0 0 auto; width: 25%; }
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        word-wrap: break-word;
+      }
+      .alert {
+        position: relative;
+        padding: 1rem;
+        margin-bottom: 1rem;
+        border: 1px solid transparent;
+        border-radius: 0.375rem;
+      }
+    }
+
     :root {
       --primary: #0d6efd;
       --bg: #f8f9fa;
@@ -75,7 +261,7 @@
     }
 
     body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       min-height: 100vh;
@@ -270,13 +456,15 @@
     .tag-dedicated { background: #fff3cd; color: #664d03; }
     .tag-china-optimized { background: #f8d7da; color: #842029; }
     .tag-storage { background: #e2e3e5; color: #41464b; }
+    .tag-temp { background: #e0cffc; color: #3d0a91; }
 
     [data-theme="dark"] .tag-kvm { background: #0f5132; color: #d1e7dd; }
     [data-theme="dark"] .tag-nvme { background: #055160; color: #cff4fc; }
     [data-theme="dark"] .tag-ssd { background: #055160; color: #cff4fc; }
     [data-theme="dark"] .tag-dedicated { background: #664d03; color: #fff3cd; }
     [data-theme="dark"] .tag-storage { background: #41464b; color: #e2e3e5; }
-    [data-theme="dark"] .tag-China-Optimized { background: #660000; color: #ff9999; } /* 👈 新增：暗黑模式下 CN2 标签的背景和文字颜色 */
+    [data-theme="dark"] .tag-china-optimized { background: #660000; color: #ff9999; }
+    [data-theme="dark"] .tag-temp { background: #3d0a91; color: #e0cffc; }
 
     footer {
       background: var(--footer-bg);
@@ -312,7 +500,7 @@
       border-color: var(--alert-border);
       color: var(--alert-text);
       padding: 0.6rem 1rem;
-      margin-top: 1.8rem !important;     
+      margin-top: 1.8rem !important;
     }
 
     /* Dark mode toggle button */
@@ -436,7 +624,7 @@
         <a class="navbar-brand" href="/">
           <i class="bi bi-hdd-stack me-1"></i> Cheap VPS Deals
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navMenu">
@@ -540,8 +728,8 @@
   <!-- Data file (edit this one) -->
   <script src="deals.js"></script>
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Bootstrap JS (Cloudflare CDN + 国内镜像自动回退) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js" onerror="this.onerror=null;this.src='https://cdn.staticfile.net/bootstrap/5.3.3/js/bootstrap.bundle.min.js';"></script>
 
   <script>
     // ========== i18n ==========
@@ -643,7 +831,6 @@
       }
       const langBtn = document.getElementById("langToggle");
       if (langBtn) langBtn.textContent = t("lang_btn");
-      // Update "All Countries" option if still present
       const allOpt = document.querySelector('#countryFilter option[value="all"]');
       if (allOpt) allOpt.textContent = t("country_all");
       const backBtn = document.getElementById("backToTop");
@@ -828,7 +1015,6 @@
       const select = document.getElementById("countryFilter");
       if (!select) return;
 
-      // Keep first option, clear the rest
       while (select.options.length > 1) select.remove(1);
 
       const countries = new Set();
@@ -853,6 +1039,17 @@
     }
 
     function setupControls() {
+      // 移动端菜单展开/折叠兜底（即使 Bootstrap JS 未加载也能切换）
+      const navToggler = document.querySelector(".navbar-toggler");
+      const navMenu = document.getElementById("navMenu");
+      if (navToggler && navMenu) {
+        navToggler.addEventListener("click", () => {
+          if (typeof window.bootstrap === "undefined") {
+            navMenu.classList.toggle("show");
+          }
+        });
+      }
+
       document.querySelectorAll(".filter-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
