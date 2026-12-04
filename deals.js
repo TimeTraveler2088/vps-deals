@@ -114,7 +114,7 @@ Multiple Locations，US`,
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=952",
     buttonText: "Buy Now"
   },
-   {
+  {
     section: "under25",
     provider: "ColoCrossing",
     plan: "3 vCPU - 4GB RAM",
@@ -395,7 +395,6 @@ CN2 GIA & AS9929 & CMIN2`,
     link: "https://portal.sa.net/aff.php?aff=399",
     buttonText: "Buy Now"
   },    
-
 
   // ---------- Storage VPS ----------
   {
