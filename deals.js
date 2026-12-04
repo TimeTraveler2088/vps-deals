@@ -335,7 +335,7 @@ Multiple Global Locations
 CN2 GIA & AS9929 & CMIN2`,
     price: "$29",
     period: "/ month，USA code: Hi,LAX",
-    link: "https://www.dmit.io/aff.php?aff=11031&pid=265",
+    link: "https://gomami.io/aff.php?aff=977&pid=27",
     buttonText: "Buy Now"
   },  
   {
@@ -428,5 +428,5 @@ One-time & rental numbers`,
     link: "https://tiger-sms.com/r/8cdtzmmj",
     buttonText: "Buy Now"
   },
-  
+
 ];
