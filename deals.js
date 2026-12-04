@@ -7,23 +7,23 @@ const dealsData = [
 
   // ---------- ≤ $25 / year ----------
   {
-    section: "under25",           // 所属分区：under25 / under30 / China / storage / tempsms
-    provider: "DartNode",         // 商家名称
-    plan: "1 vCPU - 1GB RAM",     // 套餐规格
-    tags: [ "kvm", "ssd"],         // 标签：china-optimized / kvm / nvme / dedicated / storage
-    country: "USA",                // 国家
-    specs: `1 vCPU Ryzen                
+    section: "under25",
+    provider: "DartNode",
+    plan: "1 vCPU - 1GB RAM",
+    tags: ["kvm", "ssd"],
+    country: "USA",
+    specs: `1 vCPU Ryzen
 1GB RAM
 10GB SSD
 Unmetered Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$12",
     period: "/ year",
-    link: "https://dartnode.com/warehouse-deals/506?aff=ChubbyRaccoon758",                    // 购买链接，改成真实链接
+    link: "https://dartnode.com/warehouse-deals/506?aff=ChubbyRaccoon758",
     buttonText: "Buy Now"
-  },  
+  },
   {
     section: "under25",
     provider: "DediRock",
@@ -54,7 +54,7 @@ Los Angeles, US`,
 3000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$12.2",
     period: "/ year",
     link: "https://qqvps.cc/1941.html",
@@ -72,17 +72,17 @@ Multiple Locations,US`,
 20 TB Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$14.2",
     period: "/ year",
     link: "https://qqvps.cc/1948.html",
     buttonText: "Buy Now"
-  },      
+  },
   {
     section: "under25",
     provider: "BitsFlow",
     plan: "1 vCPU - 1GB RAM",
-    tags: ["kvm","nvme"],
+    tags: ["kvm", "nvme"],
     country: "USA, Germany, United Kingdom, Hong Kong, Japan",
     specs: `1 vCPU
 1GB RAM
@@ -108,7 +108,7 @@ Multiple Global Locations`,
 3000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$21.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=952",
@@ -126,17 +126,19 @@ Multiple Locations,US`,
 10 TB Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$24.9",
     period: "/ year",
     link: "https://cloud.colocrossing.com/aff.php?aff=799&pid=204",
     buttonText: "Buy Now"
-  },   
+  },
+
+  // ---------- ≥ $30 / year ----------
   {
-    section: "under25",
+    section: "under30",
     provider: "BitsFlow",
     plan: "1 vCPU - 1GB RAM",
-    tags: ["kvm","nvme"],
+    tags: ["kvm", "nvme"],
     country: "USA, Germany, United Kingdom, Hong Kong, Japan",
     specs: `1 vCPU
 1GB RAM
@@ -144,14 +146,12 @@ Multiple Locations,US`,
 2000G Bandwidth
 1× IPv4 + /64 IPv6
 2.5Gbps Port
-Multiple Global Locations,Japan`,
+Multiple Global Locations, Japan`,
     price: "$28",
     period: "/ year",
     link: "https://ccp.bitsflow.cloud/order/main/packages/fcf26-tyo/?group_id=53&a=Njk2",
     buttonText: "Buy Now"
   },
-
-  // ---------- ≥ $30 / year ----------
   {
     section: "under30",
     provider: "Evoxt",
@@ -166,7 +166,7 @@ Multiple Global Locations,Japan`,
 1Gbps Port
 Multiple Global Locations`,
     price: "$2.8",
-    period: "/ month,code: AFF1978-88",
+    period: "/ month, code: AFF1978-88",
     link: "https://console.evoxt.com/aff.php?aff=1978",
     buttonText: "Buy Now"
   },
@@ -184,10 +184,10 @@ Multiple Global Locations`,
 1Gbps Port
 Multiple Global Locations`,
     price: "$3.1",
-    period: "/ month,code: 11VPS35",
+    period: "/ month, code: 11VPS35",
     link: "https://justhost.asia/?ref=281025",
     buttonText: "Buy Now"
-  },  
+  },
   {
     section: "under30",
     provider: "DMIT",
@@ -236,12 +236,12 @@ Japan`,
 5000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$35.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=953",
     buttonText: "Buy Now"
-  }, 
+  },
   {
     section: "under30",
     provider: "RackNerd",
@@ -254,7 +254,7 @@ Multiple Locations,US`,
 7000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations,US`,
+Multiple Locations, US`,
     price: "$59.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=954",
@@ -318,31 +318,31 @@ AS9929 & CMIN2`,
     period: "/ year",
     link: "https://clients.zgovps.com/?affid=906&oid=7",
     buttonText: "Buy Now"
-  },  
+  },
   {
     section: "china",
     provider: "GoMami",
     plan: "CN2 GIA & AS9929 & CMIN2",
-    tags: ["kvm", "nvme" , "china-optimized"],
+    tags: ["kvm", "nvme", "china-optimized"],
     country: "USA, Hong Kong, Japan, Singapore",
     specs: `2 vCPU
 2GB RAM
 40GB SSD
 1000G Bandwidth
-1× IPv4 
+1× IPv4
 1Gbps Port
 Multiple Global Locations
 CN2 GIA & AS9929 & CMIN2`,
     price: "$29",
-    period: "/ month,USA code: Hi,LAX",
+    period: "/ month, USA code: Hi,LAX",
     link: "https://gomami.io/aff.php?aff=977&pid=27",
     buttonText: "Buy Now"
-  },  
+  },
   {
     section: "china",
     provider: "DMIT",
     plan: "CN2 GIA",
-    tags: ["kvm", "ssd" , "china-optimized"],
+    tags: ["kvm", "ssd", "china-optimized"],
     country: "Hong Kong",
     specs: `1 vCPU
 1GB RAM
@@ -361,7 +361,7 @@ CN2 GIA`,
     section: "china",
     provider: "BandwagonHost",
     plan: "CN2 GIA",
-    tags: ["kvm", "ssd" , "china-optimized"],
+    tags: ["kvm", "ssd", "china-optimized"],
     country: "USA",
     specs: `2 vCPU
 1GB RAM
@@ -380,7 +380,7 @@ CN2 GIA`,
     section: "china",
     provider: "Riven",
     plan: "CN2 GIA & AS9929 & CMIN2",
-    tags: ["kvm", "nvme" , "china-optimized"],
+    tags: ["kvm", "nvme", "china-optimized"],
     country: "Japan, Singapore",
     specs: `2 vCPU AMD Ryzen 9950X
 4GB RAM
@@ -388,13 +388,13 @@ CN2 GIA`,
 1000G Bandwidth
 1× IPv4
 1Gbps Port
-Japan,Singapore
+Japan, Singapore
 CN2 GIA & AS9929 & CMIN2`,
     price: "$49",
     period: "/ month",
     link: "https://portal.sa.net/aff.php?aff=399",
     buttonText: "Buy Now"
-  },    
+  },
 
   // ---------- Storage VPS ----------
   {
@@ -406,7 +406,6 @@ CN2 GIA & AS9929 & CMIN2`,
     specs: `1 vCPU
 1GB RAM
 256G - 2TB HDD
-
 2000G Bandwidth
 1× IPv4
 1Gbps Port
@@ -423,9 +422,10 @@ New York, US`,
     provider: "Tiger SMS",
     plan: "SMS",
     tags: ["temp sms"],
-    specs: `100+ countries,300+ services
+    specs: `100+ countries, 300+ services
 One-time & rental numbers`,
     link: "https://tiger-sms.com/r/8cdtzmmj",
     buttonText: "Buy Now"
   },
+
 ];
