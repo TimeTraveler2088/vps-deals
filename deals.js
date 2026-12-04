@@ -172,7 +172,7 @@ Multiple Global Locations`,
   },
   {
     section: "under30",
-    provider: " JustHost",
+    provider: "JustHost",
     plan: "1 vCPU - 1G RAM",
     tags: ["kvm", "nvme"],
     country: "USA, Germany, United Kingdom, Hong Kong, Japan",
@@ -411,7 +411,7 @@ CN2 GIA & AS9929 & CMIN2`,
 1× IPv4
 1Gbps Port
 New York, US`,
-    price: "$$12.8",
+    price: "$12.8",
     period: "/ year",
     link: "https://qqvps.cc/1913.html",
     buttonText: "Buy Now"
@@ -428,5 +428,5 @@ One-time & rental numbers`,
     link: "https://tiger-sms.com/r/8cdtzmmj",
     buttonText: "Buy Now"
   },
-
+  
 ];
