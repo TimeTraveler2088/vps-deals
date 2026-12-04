@@ -428,5 +428,4 @@ One-time & rental numbers`,
     link: "https://tiger-sms.com/r/8cdtzmmj",
     buttonText: "Buy Now"
   },
-
 ];
