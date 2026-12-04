@@ -18,7 +18,7 @@ const dealsData = [
 Unmetered Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$12",
     period: "/ year",
     link: "https://dartnode.com/warehouse-deals/506?aff=ChubbyRaccoon758",                    // 购买链接，改成真实链接
@@ -54,7 +54,7 @@ Los Angeles, US`,
 3000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$12.2",
     period: "/ year",
     link: "https://qqvps.cc/1941.html",
@@ -72,7 +72,7 @@ Multiple Locations，US`,
 20 TB Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$14.2",
     period: "/ year",
     link: "https://qqvps.cc/1948.html",
@@ -108,7 +108,7 @@ Multiple Global Locations`,
 3000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$21.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=952",
@@ -126,7 +126,7 @@ Multiple Locations，US`,
 10 TB Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$24.9",
     period: "/ year",
     link: "https://cloud.colocrossing.com/aff.php?aff=799&pid=204",
@@ -166,7 +166,7 @@ Multiple Global Locations,Japan`,
 1Gbps Port
 Multiple Global Locations`,
     price: "$2.8",
-    period: "/ month，code: AFF1978-88",
+    period: "/ month,code: AFF1978-88",
     link: "https://console.evoxt.com/aff.php?aff=1978",
     buttonText: "Buy Now"
   },
@@ -184,7 +184,7 @@ Multiple Global Locations`,
 1Gbps Port
 Multiple Global Locations`,
     price: "$3.1",
-    period: "/ month，code: 11VPS35",
+    period: "/ month,code: 11VPS35",
     link: "https://justhost.asia/?ref=281025",
     buttonText: "Buy Now"
   },  
@@ -236,7 +236,7 @@ Japan`,
 5000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$35.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=953",
@@ -254,7 +254,7 @@ Multiple Locations，US`,
 7000G Bandwidth
 1× IPv4
 1Gbps Port
-Multiple Locations，US`,
+Multiple Locations,US`,
     price: "$59.9",
     period: "/ year",
     link: "https://my.racknerd.com/aff.php?aff=12581&pid=954",
@@ -334,7 +334,7 @@ AS9929 & CMIN2`,
 Multiple Global Locations
 CN2 GIA & AS9929 & CMIN2`,
     price: "$29",
-    period: "/ month，USA code: Hi,LAX",
+    period: "/ month,USA code: Hi,LAX",
     link: "https://gomami.io/aff.php?aff=977&pid=27",
     buttonText: "Buy Now"
   },  
@@ -388,7 +388,7 @@ CN2 GIA`,
 1000G Bandwidth
 1× IPv4
 1Gbps Port
-Japan，Singapore
+Japan,Singapore
 CN2 GIA & AS9929 & CMIN2`,
     price: "$49",
     period: "/ month",
@@ -423,7 +423,7 @@ New York, US`,
     provider: "Tiger SMS",
     plan: "SMS",
     tags: ["temp sms"],
-    specs: `100+ countries · 300+ services
+    specs: `100+ countries,300+ services
 One-time & rental numbers`,
     link: "https://tiger-sms.com/r/8cdtzmmj",
     buttonText: "Buy Now"
