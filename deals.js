@@ -302,6 +302,25 @@ CN2 GIA & AS9929 & CMIN2`,
   },
   {
     section: "china",
+    provider: "NovixLink",
+    plan: "Dual IPS & AS9929 & CMIN2",
+    tags: ["kvm", "nvme", "china-optimized"],
+    country: "USA, Germany",
+    specs: `1 vCPU
+768MB RAM
+10GB NVMe SSD
+500G Bandwidth
+1× IPv4 + /64 IPv6
+100 Mbps Port
+Los Angeles, US, Germany
+AS9929 & CMIN2`,
+    price: "$4.8",
+    period: "/ month",
+    link: "https://novixlink.com/aff.php?aff=781&pid=34",
+    buttonText: "Buy Now"
+  },  
+  {
+    section: "china",
     provider: "ZgoCloud",
     plan: "AS9929 & CMIN2",
     tags: ["kvm", "nvme", "china-optimized"],
