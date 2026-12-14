@@ -351,7 +351,7 @@ CN2 GIA & AS9929 & CMIN2`,
 1× IPv4 + /64 IPv6
 200 Mbps Port
 USA, Hong Kong
-CN2 GIA`,
+CN2 GIA & CU2 & CMIN2`,
     price: "$8",
     period: "/ month",
     link: "https://members.hhost.com/aff/mHppd9?type=1&pid=44&cycle=0",
