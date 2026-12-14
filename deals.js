@@ -321,6 +321,44 @@ AS9929 & CMIN2`,
   },
   {
     section: "china",
+    provider: "Panstar",
+    plan: "CN2 GIA & AS9929 & CMIN2",
+    tags: ["kvm", "nvme", "china-optimized"],
+    country: "USA, Germany, Hong Kong",
+    specs: `1 vCPU
+1GB RAM
+10GB NVMe SSD
+500G Bandwidth
+1× IPv4 + /64 IPv6
+512 Mbps Port
+Multiple Global Locations
+CN2 GIA & AS9929 & CMIN2`,
+    price: "$6.9",
+    period: "/ month",
+    link: "https://panstar.ai/servers?regionId=6&nodeId=27&productId=44&planId=777&cycle=1&aff=SNUXGGFL",
+    buttonText: "Buy Now"
+  },
+  {
+    section: "china",
+    provider: "HHost",
+    plan: "CN2 GIA & CU2 & CMIN2",
+    tags: ["kvm", "ssd", "china-optimized"],
+    country: "USA, Hong Kong",
+    specs: `1 vCPU
+2GB RAM
+10GB SSD
+400G Bandwidth
+1× IPv4 + /64 IPv6
+200 Mbps Port
+USA, Hong Kong
+CN2 GIA`,
+    price: "$8",
+    period: "/ month",
+    link: "https://members.hhost.com/aff/mHppd9?type=1&pid=44&cycle=0",
+    buttonText: "Buy Now"
+  },  
+  {
+    section: "china",
     provider: "GoMami",
     plan: "CN2 GIA & AS9929 & CMIN2",
     tags: ["kvm", "nvme", "china-optimized"],
